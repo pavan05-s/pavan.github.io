@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavan S | Web Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dungeon-black': '#0a0a12',
+                        'neon-blue': '#00a8ff',
+                        'glow-blue': '#00eeff',
+                    },
+                    animation: {
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        glow: {
+                            'from': { textShadow: '0 0 5px #00a8ff, 0 0 10px #00a8ff, 0 0 15px #00eeff' },
+                            'to': { textShadow: '0 0 10px #00a8ff, 0 0 20px #00a8ff, 0 0 30px #00eeff' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="min-h-screen bg-dungeon-black">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-dungeon-black/80 backdrop-blur-sm py-4 px-8">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-xl orbitron glow-text text-neon-blue">Pavan S</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#hero" class="nav-link text-white hover:text-neon-blue transition-colors">Home</a>
+                <a href="#about" class="nav-link text-white hover:text-neon-blue transition-colors">About</a>
+                <a href="#skills" class="nav-link text-white hover:text-neon-blue transition-colors">Skills</a>
+                <a href="#projects" class="nav-link text-white hover:text-neon-blue transition-colors">Dungeons</a>
+                <a href="#journey" class="nav-link text-white hover:text-neon-blue transition-colors">Journey</a>
+                <a href="#contact" class="nav-link text-white hover:text-neon-blue transition-colors">Summon</a>
+            </div>
+            <div class="md:hidden">
+                <i data-feather="menu" class="text-white"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div id="particles-container" class="absolute inset-0"></div>
+        <div class="container mx-auto px-4 text-center z-10" data-aos="fade-up" data-aos-duration="1500">
+            <h1 class="text-5xl md:text-7xl font-bold orbitron glow-text text-neon-blue mb-4">Pavan S</h1>
+            <h2 class="text-2xl md:text-3xl text-white mb-6">Web Designer</h2>
+            <p class="text-xl md:text-2xl text-glow-blue max-w-2xl mx-auto">Leveling Up the Web, One Design at a Time.</p>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i data-feather="chevron-down" class="text-neon-blue"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl orbitron text-neon-blue text-center mb-12" data-aos="fade-up">About Me</h2>
+            <div class="max-w-3xl mx-auto text-center" data-aos="fade-up" data-aos-delay="200">
+                <p class="text-lg md:text-xl leading-relaxed">
+                    I'm a web designer who turns ideas into sleek, responsive, and engaging digital experiences. Inspired by the Solo Leveling journey, I evolve daily—mastering tools, sharpening design, and building websites that feel alive. Every project is a new raid, every client a new quest, every website a victory.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 bg-black/20">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl orbitron text-neon-blue text-center mb-12" data-aos="fade-up">Hunter Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="p-6 rounded-lg bg-dungeon-black/50 border border-gray-800" data-aos="fade-right" data-aos-delay="100">
+                    <h3 class="text-xl text-white mb-3">HTML & CSS</h3>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 90%"></div>
+                    </div>
+                    <p class="text-neon-blue mt-2">Level 90</p>
+                </div>
+                <div class="p-6 rounded-lg bg-dungeon-black/50 border border-gray-800" data-aos="fade-left" data-aos-delay="200">
+                    <h3 class="text-xl text-white mb-3">Responsive Design</h3>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 85%"></div>
+                    </div>
+                    <p class="text-neon-blue mt-2">Level 85</p>
+                </div>
+                <div class="p-6 rounded-lg bg-dungeon-black/50 border border-gray-800" data-aos="fade-right" data-aos-delay="300">
+                    <h3 class="text-xl text-white mb-3">No-Code Tools</h3>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 75%"></div>
+                    </div>
+                    <p class="text-neon-blue mt-2">Level 75</p>
+                </div>
+                <div class="p-6 rounded-lg bg-dungeon-black/50 border border-gray-800" data-aos="fade-left" data-aos-delay="400">
+                    <h3 class="text-xl text-white mb-3">UI/UX Design</h3>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 70%"></div>
+                    </div>
+                    <p class="text-neon-blue mt-2">Level 70</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl orbitron text-neon-blue text-center mb-12" data-aos="fade-up">Cleared Dungeons</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="dungeon-gate p-6 rounded-lg bg-dungeon-black/50" data-aos="zoom-in" data-aos-delay="100">
+                    <h3 class="text-xl text-white mb-3">Responsive Landing Page</h3>
+                    <p class="text-gray-300">A fully responsive landing page with modern design principles.</p>
+                </div>
+                <div class="dungeon-gate p-6 rounded-lg bg-dungeon-black/50" data-aos="zoom-in" data-aos-delay="200">
+                    <h3 class="text-xl text-white mb-3">E-commerce Layout</h3>
+                    <p class="text-gray-300">A sleek e-commerce design focused on user experience and conversions.</p>
+                </div>
+                <div class="dungeon-gate p-6 rounded-lg bg-dungeon-black/50" data-aos="zoom-in" data-aos-delay="300">
+                    <h3 class="text-xl text-white mb-3">Portfolio Template</h3>
+                    <p class="text-gray-300">A customizable portfolio template for creative professionals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section id="journey" class="py-20 px-4 bg-black/20">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl orbitron text-neon-blue text-center mb-12" data-aos="fade-up">Level Up Path</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-xl text-neon-blue mb-2">Level 1</h3>
+                    <h4 class="text-lg text-white mb-2">First Website</h4>
+                    <p class="text-gray-300">The beginning of my journey into web design.</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-xl text-neon-blue mb-2">Level 2</h3>
+                    <h4 class="text-lg text-white mb-2">Advanced Layouts</h4>
+                    <p class="text-gray-300">Mastering complex layouts and responsive design.</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-xl text-neon-blue mb-2">Level 3</h3>
+                    <h4 class="text-lg text-white mb-2">No-Code Tools</h4>
+                    <p class="text-gray-300">Expanding skills with modern no-code platforms.</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-xl text-neon-blue mb-2">Level 4</h3>
+                    <h4 class="text-lg text-white mb-2">Freelance Projects</h4>
+                    <p class="text-gray-300">Working with real clients and delivering solutions.</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="400">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-xl text-glow-blue mb-2">Next Level</h3>
+                    <h4 class="text-lg text-white mb-2">Legendary Web Designer</h4>
+                    <p class="text-gray-300">The ongoing quest for mastery and innovation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl orbitron text-neon-blue mb-12" data-aos="fade-up">Summon Me for Your Next Quest</h2>
+            <div class="summon-circle mb-12" data-aos="zoom-in">
+                <div class="text-center z-10">
+                    <p class="text-white text-lg">Ready to begin?</p>
+                </div>
+                <div class="rune" style="top: 10%; left: 50%; transform: translateX(-50%);">⚡</div>
+                <div class="rune" style="top: 50%; right: 10%;">🔥</div>
+                <div class="rune" style="bottom: 10%; left: 50%; transform: translateX(-50%);">💧</div>
+                <div class="rune" style="top: 50%; left: 10%;">🌪️</div>
+            </div>
+            <div class="flex justify-center space-x-6" data-aos="fade-up" data-aos-delay="200">
+                <a href="mailto:contact@pavan.com" class="text-neon-blue hover:text-glow-blue transition-colors">
+                    <i data-feather="mail" class="w-8 h-8"></i>
+                </a>
+                <a href="https://github.com" target="_blank" class="text-neon-blue hover:text-glow-blue transition-colors">
+                    <i data-feather="github" class="w-8 h-8"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="text-neon-blue hover:text-glow-blue transition-colors">
+                    <i data-feather="linkedin" class="w-8 h-8"></i>
+                </a>
+                <a href="https://behance.net" target="_blank" class="text-neon-blue hover:text-glow-blue transition-colors">
+                    <i data-feather="image" class="w-8 h-8"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 text-center border-t border-gray-800">
+        <p class="text-gray-400">© 2023 Pavan S. All rights reserved. Forged in the digital dungeon.</p>
+    </footer>
+
+    <script>
+        // Initialize animations
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+        
+        // Initialize feather icons
+        feather.replace();
+        
+        // Particle animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.getElementById('particles-container');
+            const particleCount = 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                createParticle(container);
+            }
+            
+            function createParticle(container) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                const size = Math.random() * 5 + 2;
+                const posX = Math.random() * 100;
+                const posY = Math.random() * 100;
+                const delay = Math.random() * 5;
+                
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${posX}vw`;
+                particle.style.top = `${posY}vh`;
+                particle.style.animationDelay = `${delay}s`;
+                
+                container.appendChild(particle);
+                
+                anime({
+                    targets: particle,
+                    translateX: () => anime.random(-50, 50) + 'vw',
+                    translateY: () => anime.random(-50, 50) + 'vh',
+                    opacity: [0, 1, 0],
+                    duration: () => anime.random(5000, 15000),
+                    easing: 'easeInOutQuad',
+                    complete: function() {
+                        particle.remove();
+                        createParticle(container);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
